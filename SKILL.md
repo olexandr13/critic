@@ -1,6 +1,7 @@
 ---
 name: critic
-description: 1.3 Strict honest critique of anything (code, a diff or PR, a design, an idea, a plan, a document, any result of work). Lists the real drawbacks, ranked by severity. Use when the user asks to criticise, poke holes in, highlight drawbacks or find what is wrong with something.
+version: 1.4
+description: Strict honest critique of anything (code, a diff or PR, a design, an idea, a plan, a document, any result of work). Lists the real drawbacks, ranked by severity. Use when the user asks to criticise, poke holes in, highlight drawbacks or find what is wrong with something.
 argument-hint: "[file, path, URL, or just text description of the thing to criticise]"
 ---
 
@@ -17,7 +18,7 @@ Before judging, look at the thing: read the files, the diff, the page, the whole
 ## Rules
 
 1. **Every drawback must be real.** Each one needs evidence: a quote, a line number, a number, a missing case, or a concrete scenario. If you cannot point to it, drop it. No invented flaws, no fluff. If you find no real drawbacks, say so — do not manufacture any.
-2. **Risks need a mechanism.** For ideas and plans, a drawback can be a risk, but it must say how things go wrong: who or what, and when. "Could be an issue" or "might not scale" without that gets dropped.
+2. **Risks need a mechanism.** A drawback can be a risk, but it must say how things go wrong: who or what, and when. "Could be an issue" or "might not scale" without that gets dropped.
 3. **No softening.** No compliment sandwich, no "overall great work, but…". State the problem plainly.
 4. **Rank by severity.** Worst first. Use these tags:
    - 🔴 **Critical** — broken, wrong, unsafe, or defeats the purpose
@@ -26,11 +27,11 @@ Before judging, look at the thing: read the files, the diff, the page, the whole
 5. **Say why it matters.** For each drawback: what is wrong → why it is a problem (consequence) → the fix (if any).
 6. **No fake balance.** Don't inflate small problems to sound harsh, and don't downplay big ones.
 7. **Be concise** unless the user asks for more detail. No intro, no outro.
-8. **Limit** the number of drawbacks to ~5. If there are more, focus on the most severe ones.
+8. **Limit** the number of drawbacks to ~5. If there are more, focus on the most severe ones and state how many lesser drawbacks were omitted.
 
 ## Output format
 
-Use list and formatting so each statement parts are easy to read apart.
+Give each part of a drawback its own labelled sub-bullet, so the parts are easy to tell apart.
 
 ```
 ## Verdict
@@ -38,7 +39,9 @@ Use list and formatting so each statement parts are easy to read apart.
 
 ## Drawbacks
 1. 🔴 **<short title>**
-<what's wrong, with evidence>. <why it matters>. <fix (if any)>
+   - **Problem:** <the problem, with evidence>
+   - **Why it matters:** <the consequence>
+   - **Fix:** <the fix, if any>
 
 2. 🟠 **<short title>**
 ...
