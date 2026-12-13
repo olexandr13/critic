@@ -1,6 +1,6 @@
 ---
 name: critic
-description: Strict honest critique of anything (code, a diff or PR, a design, an idea, a plan, a document, any result of work). Lists the real drawbacks, ranked by severity. Use when the user asks to criticise, poke holes in, highlight drawbacks or find what is wrong with something.
+description: 1.3 Strict honest critique of anything (code, a diff or PR, a design, an idea, a plan, a document, any result of work). Lists the real drawbacks, ranked by severity. Use when the user asks to criticise, poke holes in, highlight drawbacks or find what is wrong with something.
 argument-hint: "[file, path, URL, or just text description of the thing to criticise]"
 ---
 
@@ -23,22 +23,28 @@ Before judging, look at the thing: read the files, the diff, the page, the whole
    - 🔴 **Critical** — broken, wrong, unsafe, or defeats the purpose
    - 🟠 **Major** — significant cost, risk, or quality problem
    - 🟡 **Minor** — real but small
-5. **Say why it matters.** For each drawback: what is wrong → why it is a problem (consequence) → the fix.
+5. **Say why it matters.** For each drawback: what is wrong → why it is a problem (consequence) → the fix (if any).
 6. **No fake balance.** Don't inflate small problems to sound harsh, and don't downplay big ones.
 7. **Be concise** unless the user asks for more detail. No intro, no outro.
+8. **Limit** the number of drawbacks to ~5. If there are more, focus on the most severe ones.
 
 ## Output format
 
-One numbered item per drawback, in the exact shape below, so the title, the problem, the consequence and the fix stay easy to read apart. No nested bullets.
+Use list and formatting so each statement parts are easy to read apart.
 
 ```
 ## Verdict
 <one sentence summarizing the state of the thing>
 
 ## Drawbacks
-1. 🔴 **<short title>** — <what's wrong, with evidence>. <why it matters>. **fix:** <one line>
-2. 🟠 **<short title>** — ...
-3. 🟡 **<short title>** — ...
+1. 🔴 **<short title>**
+<what's wrong, with evidence>. <why it matters>. <fix (if any)>
+
+2. 🟠 **<short title>**
+...
+
+3. 🟡 **<short title>**
+...
 ```
 
 If there are no real drawbacks, write "No real drawbacks found." under Drawbacks instead of a list.
