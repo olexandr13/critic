@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "critic": {
+      "commit": "7ef58abdf23fe63f44dd723935df0ffb1339db26",
+      "computedHash": "7cedb313e50f27e1b533004a48595c1bfd38ff4018441ac31ec96285fa7869f5",
+      "skillPath": "SKILL.md",
+      "source": "olexandr13/critic",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
