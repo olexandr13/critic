@@ -1,6 +1,6 @@
 ---
 name: critic
-version: 1.4
+version: 1.5
 description: Strict honest critique of anything (code, a diff or PR, a design, an idea, a plan, a document, any result of work). Lists the real drawbacks, ranked by severity. Use when the user asks to criticise, poke holes in, highlight drawbacks or find what is wrong with something.
 argument-hint: "[file, path, URL, or just text description of the thing to criticise]"
 ---
