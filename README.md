@@ -2,9 +2,9 @@
 
 [![skills.sh](https://skills.sh/b/olexandr13/critic)](https://skills.sh/olexandr13/critic)
 
-An agent skill for strict, honest critique of anything: code, a diff or PR, a design, an idea, a plan, a document. It lists only the real drawbacks, with evidence, ranked by severity.
+An agent skill for strict, honest critique of anything. It lists only the real drawbacks, with evidence, ranked by severity.
 
-> ⚠️ No praise, no strengths, only drawbacks. Skip it if blunt criticism would hurt more than help.
+> ⚠️ No praise, no strengths, only drawbacks. Skip it if criticism would hurt more than help.
 
 ## Install
 
